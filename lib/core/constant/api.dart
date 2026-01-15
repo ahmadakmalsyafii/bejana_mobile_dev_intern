@@ -1,3 +1,5 @@
-class api {
-  static const String baseUrl = 'https://rickandmortyapi.com/api/';
-}
+
+const baseURL = "https://rickandmortyapi.com/api";
+const characterEndpoint = "character";
+const locationEndpoint = "location";
+const episodeEndpoint = "episode";

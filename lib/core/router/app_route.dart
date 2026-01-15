@@ -1,44 +1,18 @@
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:rickandmorty_app/core/constant/routes.dart';
 
 class AppRouter {
-  static const String home = '/';
-  static const String detail = 'detail';
-  static const String search = 'search';
-  static const String favorite = 'favorite';
-
   static final GoRouter router = GoRouter(
-    initialLocation: home,
-    debugLogDiagnostics: true, // Ubah ke false saat rilis
+    initialLocation: homePage,
+    debugLogDiagnostics: true,
     routes: [
-      // 1. Home Page (Halaman Utama)
       GoRoute(
-        path: home,
+        path: homePage,
         name: 'home',
-        // builder: (context, state) => const HomePage(),
         routes: [
-          // 2. Detail Page (Sub-route dari Home)
-          // Kita bisa passing object Character via 'extra'
-          GoRoute(
-            path: detail,
-            name: 'detail',
-            // builder: (context, state) {
-            //   final characterData = state.extra;
-            //   return DetailPage(character: characterData);
-            // },
-          ),
-          // 3. Search Page
-          GoRoute(
-            path: search,
-            name: 'search',
-            // builder: (context, state) => const SearchPage(),
-          ),
-          // 4. Favorite Page
-          GoRoute(
-            path: favorite,
-            name: 'favorite',
-            //  builder: (context, state) => const FavoritePage(),
-          ),
+          GoRoute(path: detailPage, name: 'detail'),
+          GoRoute(path: searchPage, name: 'search'),
+          GoRoute(path: favoritePage, name: 'favorite'),
         ],
       ),
     ],
