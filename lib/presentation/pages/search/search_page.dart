@@ -64,11 +64,12 @@ class _SearchViewState extends State<SearchView> {
             padding: const EdgeInsets.all(16.0),
             child: TextField(
               decoration: const InputDecoration(
+                prefixIcon: Icon(Icons.search, color: Colors.black54),
                 hintText: 'Search character...',
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.all(Radius.circular(50)),
                 ),
-                hintStyle: TextStyle(color: Colors.grey),
+                hintStyle: TextStyle(color: Colors.black54),
               ),
               style: const TextStyle(color: Colors.black),
               onChanged: (value) => _onSearchChanged(value, context),

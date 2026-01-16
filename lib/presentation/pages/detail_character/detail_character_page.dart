@@ -113,7 +113,7 @@ class _DetailCharacterPageState extends State<DetailCharacterPage> {
                     const SizedBox(height: 10),
                     _buildInfoRow("Gender", widget.character.gender),
                     _buildInfoRow("Status", widget.character.status),
-                    _buildInfoRow("Specie", widget.character.species),
+                    _buildInfoRow("Species", widget.character.species),
                     _buildInfoRow("Origin", widget.character.origin.name),
                     _buildInfoRow(
                       "Type",
