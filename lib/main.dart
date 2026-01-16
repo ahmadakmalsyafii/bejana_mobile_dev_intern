@@ -3,8 +3,6 @@ import 'package:rickandmorty_app/core/constant/routes.dart';
 import 'package:rickandmorty_app/domain/entities/character.dart';
 import 'package:rickandmorty_app/injection_container.dart' as di;
 import 'package:rickandmorty_app/presentation/pages/detail_character/detail_character_page.dart';
-import 'package:rickandmorty_app/presentation/pages/favorite/favorite_page.dart';
-import 'package:rickandmorty_app/presentation/pages/home/home_page.dart';
 import 'package:rickandmorty_app/presentation/pages/main_navigation.dart';
 import 'package:rickandmorty_app/presentation/pages/search/search_page.dart';
 

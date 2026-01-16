@@ -1,7 +1,6 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:rickandmorty_app/domain/usecases/characters/add_favorite_usecase.dart';
 import 'package:rickandmorty_app/domain/usecases/characters/get_favorite_characters_usecase.dart';
-import 'package:rickandmorty_app/domain/usecases/characters/is_favorite_usecase.dart';
 import 'package:rickandmorty_app/domain/usecases/characters/remove_favorite_usecase.dart';
 import 'package:rickandmorty_app/presentation/bloc/favorite/favorite_event.dart';
 import 'package:rickandmorty_app/presentation/bloc/favorite/favorite_state.dart';
