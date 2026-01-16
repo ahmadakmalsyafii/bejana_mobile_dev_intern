@@ -14,16 +14,12 @@ This application was built using Flutter Framework to display information relate
 
 ## <a name="features"></a> Features :
 
-You may list what feature you created, example :
-
 - List of character
 - Detail character
 - Search character
 - Favorite character
 
 ## <a name="libraries"></a> Libraries :
-
-You may list what libraries you used in this project, example :
 
 - Flutter (Version 3.35.2)
 - Bloc as State Management
@@ -50,6 +46,6 @@ You may list what libraries you used in this project, example :
   - `widgets`
 
 ## <a name="apk-link"></a> APK Link : 
+
 https://drive.google.com/drive/folders/19hCCa274FM1FiqsWmwdQGBEuGTm05GJo?usp=drive_link
 
-Upload your apk to google drive and attach the link here
